@@ -26,6 +26,21 @@
 </div>
 
 <br>
+
+<h3 align="center"><samp>Projetos em destaque · 2026/2</samp></h3>
+
+<div align="center">
+
+| Projeto | O que é | Minha parte |
+| :-- | :-- | :-- |
+| 🐶 [**Lulu**](https://github.com/arthurlleite/lulu-alimentador) | Alimentador automático de pets com ESP32-S3, ESP-IDF e FreeRTOS, app web local e por MQTT/TLS | Placa de controle, firmware, app e apresentação |
+| 🤖 [**Robô de sumô autônomo**](https://github.com/arthurlleite/robo-sumo-pi2) | Projeto Integrador 2: robô de 3 kg, equipe de 26 pessoas, 3º lugar no torneio | Gerente de Qualidade, eletrônica, cálculos e testes |
+| 🧾 [**Lastro**](https://github.com/LastroLabs/lastro-lancamentos) | Do extrato bancário ao lançamento contábil, com IA só onde é necessária (iLab · UnB) | Anonimização para a IA, leitor OFX, login e controle de acesso |
+| 🏛️ [**Tainacan**](https://github.com/tainacan/tainacan/pulls?q=author%3Aarthurlleite) | Plataforma livre de repositórios digitais para WordPress | 8 pull requests, 4 já incorporados |
+
+</div>
+
+<br>
 <details align="center">
     <summary>
       <samp>
@@ -35,10 +50,10 @@
     <br>
 <div align="center">
 
-  | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=arthurlleite&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kamillyvm&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kamillyvm&theme=nord_dark&utcOffset=8) |
+  | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=arthurlleite&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arthurlleite&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arthurlleite&theme=nord_dark&utcOffset=8) |
 | :-: | :-: | :-: |
 
-  | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arthurlleite&theme=nord_dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=kamillyvm&theme=nord)](https://git.io/streak-stats) |
+  | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arthurlleite&theme=nord_dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=arthurlleite&theme=nord)](https://git.io/streak-stats) |
 | :-: | :-: |
   
 </div>
