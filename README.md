@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2dd4bf,100:60a5fa"/>
 
 <p align="center">
-  <img src="assets/header.svg?v=2" alt="Arthur Carvalho Leite · Engenharia de Software na UnB" width="100%">
+  <img src="assets/header.svg?v=3" alt="Arthur Carvalho Leite · Engenharia de Software na UnB" width="100%">
 </p>
 
 <div align="center">
@@ -9,34 +9,40 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&color=2DD4BF&width=900&size=21&center=true&vCenter=true&pause=1200&lines=Estudante+de+Engenharia+de+Software+na+UnB;Ciberseguran%C3%A7a+e+risco+cibern%C3%A9tico;Backend+com+Java+e+Spring+Boot;Engenharia+de+dados+com+Kafka+e+SQL;Full+stack+com+React+e+TypeScript;Sistemas+embarcados+com+ESP32;Seja+bem-vindo!" alt="Texto digitado"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&color=2DD4BF&width=900&size=21&center=true&vCenter=true&pause=1200&lines=Estudante+de+Engenharia+de+Software+na+UnB;Ciberseguran%C3%A7a+e+risco+cibern%C3%A9tico;Backend+com+Java+e+Spring+Boot;Engenharia+de+dados+com+Kafka+e+SQL;Full+stack+com+React%2C+Next.js+e+FastAPI;Engenharia+de+requisitos;Sistemas+embarcados+com+ESP32;Seja+bem-vindo!" alt="Texto digitado"/>
 </div>
 
 <br>
 
 Sou estudante de Engenharia de Software na Universidade de Brasília. Gosto de entender como os
 sistemas funcionam por dentro e, cada vez mais, de como eles falham: hoje meu foco é cibersegurança e risco
-cibernético, junto com backend em Java e Spring Boot, engenharia de dados com streaming de eventos e
-o lado full stack, sem largar os projetos com hardware que me trouxeram até aqui. Fora do código, toco violão e leio bastante.
+cibernético, junto com backend em Java e Spring Boot, engenharia de dados com streaming de eventos o lado full
+stack e a engenharia de requisitos, sem largar os projetos com hardware que me trouxeram até aqui. Fora do código, toco violão e leio bastante.
 
 <h3 align="center"><samp>Projetos em destaque</samp></h3>
 
 <p align="center">
-  <a href="https://github.com/arthurlleite/CoopShield-SOC"><img src="assets/card-coopshield.svg?v=2" width="49%" alt="CoopShield SOC"></a>
-  <a href="https://github.com/arthurlleite/lulu-alimentador"><img src="assets/card-lulu.svg?v=2" width="49%" alt="Lulu, alimentador automático de pets"></a>
+  <a href="https://github.com/arthurlleite/CoopShield-SOC"><img src="assets/card-coopshield.svg?v=3" width="49%" alt="CoopShield SOC"></a>
+  <a href="https://github.com/Agencia-Korus"><img src="assets/card-korus.svg?v=3" width="49%" alt="Site e sistema de gestão da Agência Korus"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/arthurlleite/robo-sumo-pi2"><img src="assets/card-robo.svg?v=2" width="49%" alt="Robô de sumô autônomo"></a>
-  <a href="https://github.com/LastroLabs/lastro-lancamentos"><img src="assets/card-lastro.svg?v=2" width="49%" alt="Lastro"></a>
+  <a href="https://github.com/arthurlleite/lulu-alimentador"><img src="assets/card-lulu.svg?v=3" width="49%" alt="Lulu, alimentador automático de pets"></a>
+  <a href="https://github.com/arthurlleite/robo-sumo-pi2"><img src="assets/card-robo.svg?v=3" width="49%" alt="Robô de sumô autônomo"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/tainacan/tainacan/pulls?q=author%3Aarthurlleite"><img src="assets/card-tainacan.svg?v=2" width="49%" alt="Contribuições ao Tainacan"></a>
+  <a href="https://github.com/LastroLabs/lastro-lancamentos"><img src="assets/card-lastro.svg?v=3" width="49%" alt="Lastro"></a>
+  <a href="https://github.com/arthurlleite/2025.1-CelularSeguro"><img src="assets/card-celular.svg?v=3" width="49%" alt="Engenharia de requisitos do Celular Seguro"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/tainacan/tainacan/pulls?q=author%3Aarthurlleite"><img src="assets/card-tainacan.svg?v=3" width="49%" alt="Contribuições ao Tainacan"></a>
 </p>
 
 <p align="center">
   <a href="https://arthurlleite.github.io/CoopShield-SOC/">Demonstração do CoopShield SOC</a> ·
-  <a href="https://arthurlleite.github.io/lulu-alimentador/">Documentação do Lulu</a> ·
-  <a href="https://arthurlleite.github.io/robo-sumo-pi2/">Documentação do robô de sumô</a>
+  <a href="https://agencia-korus.github.io/docs/">Documentação da Korus</a> ·
+  <a href="https://arthurlleite.github.io/2025.1-CelularSeguro/">Requisitos do Celular Seguro</a> ·
+  <a href="https://arthurlleite.github.io/lulu-alimentador/">Lulu</a> ·
+  <a href="https://arthurlleite.github.io/robo-sumo-pi2/">Robô de sumô</a>
 </p>
 
 <h3 align="center"><samp>Tecnologias</samp></h3>
@@ -62,6 +68,7 @@ o lado full stack, sem largar os projetos com hardware que me trouxeram até aqu
 <p align="center"><samp><b>Backend</b></samp><br><br>
 <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,fastapi,postman&theme=dark" alt="Java, Spring, Node.js, Express, Python, FastAPI, Postman"><br>
 <img src="https://img.shields.io/badge/Spring%20Boot-0b1222?style=for-the-badge&logo=springboot&logoColor=2dd4bf" alt="Spring Boot">
+<img src="https://img.shields.io/badge/SQLAlchemy-0b1222?style=for-the-badge&logo=sqlalchemy&logoColor=2dd4bf" alt="SQLAlchemy">
 <img src="https://img.shields.io/badge/Spring%20Security-0b1222?style=for-the-badge&logo=springsecurity&logoColor=2dd4bf" alt="Spring Security">
 <img src="https://img.shields.io/badge/JUnit%205-0b1222?style=for-the-badge&logo=junit5&logoColor=2dd4bf" alt="JUnit 5">
 <img src="https://img.shields.io/badge/REST-0b1222?style=for-the-badge" alt="REST">
@@ -85,6 +92,15 @@ o lado full stack, sem largar os projetos com hardware que me trouxeram até aqu
 <img src="https://img.shields.io/badge/Data%20Warehouse-0b1222?style=for-the-badge" alt="Data Warehouse">
 <img src="https://img.shields.io/badge/ETL-0b1222?style=for-the-badge" alt="ETL">
 <img src="https://img.shields.io/badge/Streaming%20de%20eventos-0b1222?style=for-the-badge&logo=apachekafka&logoColor=2dd4bf" alt="Streaming de eventos">
+</p>
+
+<p align="center"><samp><b>Engenharia de requisitos e produto</b></samp><br><br>
+<img src="https://img.shields.io/badge/Elicita%C3%A7%C3%A3o%20de%20requisitos-0b1222?style=for-the-badge" alt="Elicitação de requisitos">
+<img src="https://img.shields.io/badge/Hist%C3%B3rias%20de%20usu%C3%A1rio-0b1222?style=for-the-badge" alt="Histórias de usuário">
+<img src="https://img.shields.io/badge/Modelagem-0b1222?style=for-the-badge" alt="Modelagem">
+<img src="https://img.shields.io/badge/Prioriza%C3%A7%C3%A3o-0b1222?style=for-the-badge" alt="Priorização">
+<img src="https://img.shields.io/badge/Prototipa%C3%A7%C3%A3o-0b1222?style=for-the-badge" alt="Prototipação">
+<img src="https://img.shields.io/badge/Documenta%C3%A7%C3%A3o%20t%C3%A9cnica-0b1222?style=for-the-badge" alt="Documentação técnica">
 </p>
 
 <p align="center"><samp><b>DevOps e observabilidade</b></samp><br><br>
