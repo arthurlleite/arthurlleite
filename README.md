@@ -9,15 +9,15 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&color=2DD4BF&width=900&size=21&center=true&vCenter=true&pause=1200&lines=Estudante+de+Engenharia+de+Software+na+UnB;Seguran%C3%A7a+da+informa%C3%A7%C3%A3o+e+risco+cibern%C3%A9tico;Backend+com+Java%2C+Spring+Boot+e+Kafka;Sistemas+embarcados+com+ESP32+e+FreeRTOS;Seja+bem-vindo!" alt="Texto digitado"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&weight=600&color=2DD4BF&width=900&size=21&center=true&vCenter=true&pause=1200&lines=Estudante+de+Engenharia+de+Software+na+UnB;Ciberseguran%C3%A7a+e+risco+cibern%C3%A9tico;Backend+com+Java+e+Spring+Boot;Engenharia+de+dados+com+Kafka+e+SQL;Full+stack+com+React+e+TypeScript;Sistemas+embarcados+com+ESP32;Seja+bem-vindo!" alt="Texto digitado"/>
 </div>
 
 <br>
 
 Sou estudante de Engenharia de Software na Universidade de Brasília. Gosto de entender como os
-sistemas funcionam por dentro e, cada vez mais, de como eles falham: hoje meu foco é segurança da
-informação e risco cibernético, sem largar o backend e os projetos com hardware que me trouxeram até
-aqui. Fora do código, toco violão e leio bastante.
+sistemas funcionam por dentro e, cada vez mais, de como eles falham: hoje meu foco é cibersegurança e risco
+cibernético, junto com backend em Java e Spring Boot, engenharia de dados com streaming de eventos e
+o lado full stack, sem largar os projetos com hardware que me trouxeram até aqui. Fora do código, toco violão e leio bastante.
 
 <h3 align="center"><samp>Projetos em destaque</samp></h3>
 
@@ -41,11 +41,66 @@ aqui. Fora do código, toco violão e leio bastante.
 
 <h3 align="center"><samp>Tecnologias</samp></h3>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,mongodb,postgres,docker,linux&theme=dark" alt="Java, Spring, Kafka, MongoDB, PostgreSQL, Docker, Linux"><br>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,threejs,html,css,python&theme=dark" alt="React, TypeScript, JavaScript, Three.js, HTML, CSS, Python"><br>
-  <img src="https://skillicons.dev/icons?i=c,cpp,git,githubactions,figma,ps,ai&theme=dark" alt="C, C++, Git, GitHub Actions, Figma, Photoshop, Illustrator">
+<p align="center"><samp><b>Cibersegurança e GRC</b></samp><br><br>
+<img src="https://img.shields.io/badge/Kali%20Linux-0b1222?style=for-the-badge&logo=kalilinux&logoColor=2dd4bf" alt="Kali Linux">
+<img src="https://img.shields.io/badge/Wireshark-0b1222?style=for-the-badge&logo=wireshark&logoColor=2dd4bf" alt="Wireshark">
+<img src="https://img.shields.io/badge/Nmap-0b1222?style=for-the-badge" alt="Nmap">
+<img src="https://img.shields.io/badge/Burp%20Suite-0b1222?style=for-the-badge&logo=burpsuite&logoColor=2dd4bf" alt="Burp Suite">
+<img src="https://img.shields.io/badge/OWASP-0b1222?style=for-the-badge&logo=owasp&logoColor=2dd4bf" alt="OWASP">
+<img src="https://img.shields.io/badge/MITRE%20ATT%26CK-0b1222?style=for-the-badge" alt="MITRE ATT&CK">
+<img src="https://img.shields.io/badge/ISO%2027001-0b1222?style=for-the-badge" alt="ISO 27001">
+<img src="https://img.shields.io/badge/NIST%20CSF-0b1222?style=for-the-badge" alt="NIST CSF">
+<img src="https://img.shields.io/badge/LGPD-0b1222?style=for-the-badge" alt="LGPD">
+<img src="https://img.shields.io/badge/SIEM-0b1222?style=for-the-badge" alt="SIEM">
+<img src="https://img.shields.io/badge/Elastic-0b1222?style=for-the-badge&logo=elastic&logoColor=2dd4bf" alt="Elastic">
+<img src="https://img.shields.io/badge/CodeQL-0b1222?style=for-the-badge&logo=github&logoColor=2dd4bf" alt="CodeQL">
+<img src="https://img.shields.io/badge/Trivy-0b1222?style=for-the-badge&logo=aqua&logoColor=2dd4bf" alt="Trivy">
+<img src="https://img.shields.io/badge/Gitleaks-0b1222?style=for-the-badge" alt="Gitleaks">
+<img src="https://img.shields.io/badge/JWT-0b1222?style=for-the-badge&logo=jsonwebtokens&logoColor=2dd4bf" alt="JWT">
 </p>
+
+<p align="center"><samp><b>Backend</b></samp><br><br>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,python,fastapi,postman&theme=dark" alt="Java, Spring, Node.js, Express, Python, FastAPI, Postman"><br>
+<img src="https://img.shields.io/badge/Spring%20Boot-0b1222?style=for-the-badge&logo=springboot&logoColor=2dd4bf" alt="Spring Boot">
+<img src="https://img.shields.io/badge/Spring%20Security-0b1222?style=for-the-badge&logo=springsecurity&logoColor=2dd4bf" alt="Spring Security">
+<img src="https://img.shields.io/badge/JUnit%205-0b1222?style=for-the-badge&logo=junit5&logoColor=2dd4bf" alt="JUnit 5">
+<img src="https://img.shields.io/badge/REST-0b1222?style=for-the-badge" alt="REST">
+<img src="https://img.shields.io/badge/OpenAPI-0b1222?style=for-the-badge&logo=openapiinitiative&logoColor=2dd4bf" alt="OpenAPI">
+<img src="https://img.shields.io/badge/Arquitetura%20hexagonal-0b1222?style=for-the-badge" alt="Arquitetura hexagonal">
+</p>
+
+<p align="center"><samp><b>Frontend e full stack</b></samp><br><br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vue,html,css,tailwind,vite,threejs,figma&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Vue, HTML, CSS, Tailwind, Vite, Three.js, Figma"><br>
+<img src="https://img.shields.io/badge/Vitest-0b1222?style=for-the-badge&logo=vitest&logoColor=2dd4bf" alt="Vitest">
+<img src="https://img.shields.io/badge/Playwright-0b1222?style=for-the-badge" alt="Playwright">
+<img src="https://img.shields.io/badge/Acessibilidade-0b1222?style=for-the-badge" alt="Acessibilidade">
+</p>
+
+<p align="center"><samp><b>Engenharia de dados</b></samp><br><br>
+<img src="https://skillicons.dev/icons?i=kafka,postgres,mysql,mongodb,redis,python&theme=dark" alt="Kafka, PostgreSQL, MySQL, MongoDB, Redis, Python"><br>
+<img src="https://img.shields.io/badge/SQL-0b1222?style=for-the-badge" alt="SQL">
+<img src="https://img.shields.io/badge/Pandas-0b1222?style=for-the-badge&logo=pandas&logoColor=2dd4bf" alt="Pandas">
+<img src="https://img.shields.io/badge/Jupyter-0b1222?style=for-the-badge&logo=jupyter&logoColor=2dd4bf" alt="Jupyter">
+<img src="https://img.shields.io/badge/Power%20BI-0b1222?style=for-the-badge" alt="Power BI">
+<img src="https://img.shields.io/badge/Data%20Warehouse-0b1222?style=for-the-badge" alt="Data Warehouse">
+<img src="https://img.shields.io/badge/ETL-0b1222?style=for-the-badge" alt="ETL">
+<img src="https://img.shields.io/badge/Streaming%20de%20eventos-0b1222?style=for-the-badge&logo=apachekafka&logoColor=2dd4bf" alt="Streaming de eventos">
+</p>
+
+<p align="center"><samp><b>DevOps e observabilidade</b></samp><br><br>
+<img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,linux,bash,git,grafana,prometheus&theme=dark" alt="Docker, Nginx, GitHub Actions, Linux, Bash, Git, Grafana, Prometheus"><br>
+<img src="https://img.shields.io/badge/OpenTelemetry-0b1222?style=for-the-badge&logo=opentelemetry&logoColor=2dd4bf" alt="OpenTelemetry">
+<img src="https://img.shields.io/badge/CI%2FCD-0b1222?style=for-the-badge" alt="CI/CD">
+<img src="https://img.shields.io/badge/DevSecOps-0b1222?style=for-the-badge" alt="DevSecOps">
+</p>
+
+<p align="center"><samp><b>Sistemas embarcados</b></samp><br><br>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi&theme=dark" alt="C, C++, Arduino, Raspberry Pi"><br>
+<img src="https://img.shields.io/badge/ESP32-0b1222?style=for-the-badge&logo=espressif&logoColor=2dd4bf" alt="ESP32">
+<img src="https://img.shields.io/badge/FreeRTOS-0b1222?style=for-the-badge" alt="FreeRTOS">
+<img src="https://img.shields.io/badge/MQTT-0b1222?style=for-the-badge&logo=mqtt&logoColor=2dd4bf" alt="MQTT">
+</p>
+
 
 <h3 align="center"><samp>Atividade</samp></h3>
 

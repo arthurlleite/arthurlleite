@@ -6,7 +6,7 @@
 <rect x="1" y="1" width="6" height="228" rx="3" fill="#818cf8"/>
 <circle cx="530" cy="72" r="44" fill="#818cf8" fill-opacity=".08"/>
 <g transform="translate(530 72)"><g class="ic"><rect x="-20" y="-26" width="40" height="52" rx="5" fill="none" stroke="#818cf8" stroke-width="3"/><path d="M-11 -13 H11 M-11 -3 H11 M-11 7 H3" stroke="#818cf8" stroke-width="3" stroke-linecap="round"/><path d="M3 15 L8 20 L16 10" fill="none" stroke="#818cf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
-<text x="32" y="44" class="tg">ILAB · UNB</text>
+<text x="32" y="44" class="tg">AILAB · UNB</text>
 <text x="32" y="78" class="tt">Lastro</text>
 
 <text x="32" y="112" class="ds">Do extrato bancário ao lançamento contábil, com IA só onde</text><text x="32" y="133" class="ds">é necessária. Fiz a anonimização para a IA, o leitor OFX,</text><text x="32" y="154" class="ds">o login e o controle de acesso.</text>
