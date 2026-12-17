@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2dd4bf,100:60a5fa"/>
 
 <p align="center">
-  <img src="assets/header.svg" alt="Arthur Carvalho Leite · Engenharia de Software na UnB" width="100%">
+  <img src="assets/header.svg?v=2" alt="Arthur Carvalho Leite · Engenharia de Software na UnB" width="100%">
 </p>
 
 <div align="center">
@@ -22,15 +22,15 @@ o lado full stack, sem largar os projetos com hardware que me trouxeram até aqu
 <h3 align="center"><samp>Projetos em destaque</samp></h3>
 
 <p align="center">
-  <a href="https://github.com/arthurlleite/CoopShield-SOC"><img src="assets/card-coopshield.svg" width="49%" alt="CoopShield SOC"></a>
-  <a href="https://github.com/arthurlleite/lulu-alimentador"><img src="assets/card-lulu.svg" width="49%" alt="Lulu, alimentador automático de pets"></a>
+  <a href="https://github.com/arthurlleite/CoopShield-SOC"><img src="assets/card-coopshield.svg?v=2" width="49%" alt="CoopShield SOC"></a>
+  <a href="https://github.com/arthurlleite/lulu-alimentador"><img src="assets/card-lulu.svg?v=2" width="49%" alt="Lulu, alimentador automático de pets"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/arthurlleite/robo-sumo-pi2"><img src="assets/card-robo.svg" width="49%" alt="Robô de sumô autônomo"></a>
-  <a href="https://github.com/LastroLabs/lastro-lancamentos"><img src="assets/card-lastro.svg" width="49%" alt="Lastro"></a>
+  <a href="https://github.com/arthurlleite/robo-sumo-pi2"><img src="assets/card-robo.svg?v=2" width="49%" alt="Robô de sumô autônomo"></a>
+  <a href="https://github.com/LastroLabs/lastro-lancamentos"><img src="assets/card-lastro.svg?v=2" width="49%" alt="Lastro"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/tainacan/tainacan/pulls?q=author%3Aarthurlleite"><img src="assets/card-tainacan.svg" width="49%" alt="Contribuições ao Tainacan"></a>
+  <a href="https://github.com/tainacan/tainacan/pulls?q=author%3Aarthurlleite"><img src="assets/card-tainacan.svg?v=2" width="49%" alt="Contribuições ao Tainacan"></a>
 </p>
 
 <p align="center">
