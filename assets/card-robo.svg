@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="Robô de sumô">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1222"/><stop offset="1" stop-color="#101a33"/></linearGradient>
+<style>.tt{font:700 24px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#eef2ff}.tg{font:600 12px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;fill:#f472b6;letter-spacing:2px}.ds{font:400 15px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a5b4cc}.chip{font:600 12px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#dbe4f5}.bd{font:700 11px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#0b1222}
+.ic{animation:f 4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes f{50%{transform:translateY(-4px)}}</style></defs>
+<rect x="1" y="1" width="598" height="228" rx="16" fill="url(#g)" stroke="#1f2a44"/>
+<rect x="1" y="1" width="6" height="228" rx="3" fill="#f472b6"/>
+<circle cx="530" cy="72" r="44" fill="#f472b6" fill-opacity=".08"/>
+<g transform="translate(530 72)"><g class="ic"><rect x="-22" y="-16" width="44" height="34" rx="7" fill="none" stroke="#f472b6" stroke-width="3"/><circle cx="-9" cy="0" r="4.5" fill="#f472b6"/><circle cx="9" cy="0" r="4.5" fill="#f472b6"/><path d="M0 -16 V-26" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="-28" r="3.5" fill="#f472b6"/><path d="M-28 -4 V8 M28 -4 V8 M-10 26 H10" stroke="#f472b6" stroke-width="3" stroke-linecap="round"/></g></g>
+<text x="32" y="44" class="tg">PROJETO INTEGRADOR 2 · UNB</text>
+<text x="32" y="78" class="tt">Robô de sumô</text>
+<rect x="204.39999999999998" y="60" width="74" height="22" rx="11" fill="#f472b6"/><text x="241.39999999999998" y="75.5" text-anchor="middle" class="bd">3º LUGAR</text>
+<text x="32" y="112" class="ds">Robô autônomo de 3 kg feito por uma equipe de 26 pessoas.</text><text x="32" y="133" class="ds">Fui gerente de qualidade e trabalhei na eletrônica, nos</text><text x="32" y="154" class="ds">cálculos e nos testes.</text>
+<rect x="32" y="178" width="96" height="26" rx="13" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text x="80" y="195.5" text-anchor="middle" class="chip">Eletrônica</text><rect x="136" y="178" width="88.60000000000001" height="26" rx="13" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text x="180.3" y="195.5" text-anchor="middle" class="chip">Qualidade</text><rect x="232.60000000000002" y="178" width="66.4" height="26" rx="13" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".35"/><text x="265.8" y="195.5" text-anchor="middle" class="chip">MkDocs</text>
+</svg>
